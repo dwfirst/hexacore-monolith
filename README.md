@@ -1,4 +1,4 @@
-# HexaCore Monolith-1
+﻿# HexaCore Monolith-1
 
 > A speculative processor architecture: six heterogeneous chiplets arranged in
 > hexagonal symmetry around a shared central hub — interconnect, L4 cache, and
@@ -145,3 +145,12 @@ integration, hexagonal NoC, or speculative computer architecture — I'd like
 to be in the room.
 
 Open an issue or reach out.
+
+## License & Dual Licensing
+
+Copyright © 2026 **Dwane Kimbrough** (dwfirst).
+
+This work is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. See [LICENSE](LICENSE) for full terms.
+
+* **Non-Commercial Use:** Free to read, fork, study, and build non-commercial prototypes with mandatory attribution to the author (Dwane Kimbrough / dwfirst).
+* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.com).
